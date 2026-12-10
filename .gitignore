@@ -1,7 +1,6 @@
 __pycache__/
 *.py[cod]
 .venv/
-.env
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -20,3 +19,5 @@ mail-outbox/
 
 # Built help center (scripts/build_docs.py).
 /docs/_site/
+config.bat
+node_modules

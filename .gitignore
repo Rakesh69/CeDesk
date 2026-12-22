@@ -19,5 +19,8 @@ mail-outbox/
 
 # Built help center (scripts/build_docs.py).
 /docs/_site/
-config.bat
 node_modules
+
+# secrets
+!.env.example
+config.bat
